@@ -5,3 +5,9 @@ My first entry: [September 4, 2019](https://github.com/zhumingcheng697/Process-S
 ### [Resume](https://github.com/zhumingcheng697/Process-Site/blob/master/Resume.pdf)
 
 ### [Portfolio](https://github.com/zhumingcheng697/Process-Site/blob/master/Portfolio%20Details.pdf)
+
+### [Send me an email](mailto:mz1945@nyu.edu)
+
+### [Follow me on Bilibili](https://space.bilibili.com/353007564)
+
+### [Follow me on Instagram](https://www.instagram.com/mccoy_appleseed)
