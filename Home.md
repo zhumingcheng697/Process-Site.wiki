@@ -1,6 +1,6 @@
 ### Welcome to the Process Site of McCoy Zhu!
 
-My first entry: [09.06.19](https://github.com/zhumingcheng697/Process-Site/wiki/First-Ever-Entry)
+My first entry: [September 4, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/First-Ever-Entry)
 
 [Resume](https://github.com/zhumingcheng697/Process-Site/blob/master/Resume.pdf)
 
