@@ -1,10 +1,10 @@
-## Welcome to the Process Site of McCoy Zhu!
+# Welcome to the Process Site of McCoy Zhu!
 
-### Assignments
+## Assignments
+Thoughts on [_Everything is a Remix_](https://www.youtube.com/watch?v=nJPERZDfyWc): **[September 12, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Thoughts-on-“Everything-is-a-Remix”)**
 
-
-### Random Stuff
-My first entry: [September 4, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/First-Ever-Entry)
+## Random Stuff
+My first entry: **[September 4, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/First-Ever-Entry)**
 
 ### [Resume](https://github.com/zhumingcheng697/Process-Site/blob/master/Resume.pdf)
 
