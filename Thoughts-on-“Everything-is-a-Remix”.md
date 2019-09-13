@@ -14,7 +14,7 @@ I think this is the actual core of the whole video, the motive that let Kirby Fe
 
 The Copyright Act and the Patent Act, along with all the other legislations, were all originally created to encourage people to learn from others, to “remix” others’ ideas.
 
-But as time passed by and the concept of “intellectual property” and “software patent” came out, the system of copyright and patent laws began to show its flaws: Individuals with bad intentions abuse these laws and selfishly prevent others from utilizing their ideas; patent trolls make a living by suing innocent people or companies with null patents they bought from others at a much lower price.
+But as time passed by and the concept of “intellectual property” and “software patent” came out, the system of copyright and patent laws began to show its flaws: Individuals with bad intentions abuse these laws and selfishly prevent others from utilizing their ideas; patent trolls make a living by suing innocent people or companies with null patents they bought from others.
 
 The thing is, we have to “stand on the shoulders of giants” to become the “giants” ourselves. There is no sudden breakthrough that happens overnight. All the brilliant inventions we have today must be based on other brilliant ideas that have already existed.
 
