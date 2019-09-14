@@ -16,7 +16,7 @@ The thing is, we have to “stand on the shoulders of giants” to become the �
 
 Although James Watt wasn’t the one who created the steam engine, he was the one who streamlined its design and sped up the Industrial Revolution; the Wright brothers would never be able to make their plane airborne, no matter how many tests they had done on the shape and layout of the wings, if it hadn’t been for the invention of the internal combustion engine (which is actually derived from James Watt’s steam engine); NASA had been recovering space shuttles and side rocket boosters for decades since the early 80s, but it wasn’t until a couple of years ago that SpaceX managed to make its entire Falcon 9 rocket fully reusable.
 
-By telling us that “everything is a remix,” what Kirby Ferguson really wanted to do is encourage us to openly share our ideas, to think about our interests in the larger picture, to let others create better ideas upon ours.
+By telling us that “everything is a remix,” what Kirby Ferguson really wanted to do is encourage us to openly share our ideas, to think about our interests in the larger picture, to let others create better ideas by “remixing” ours.
 
 We live in a world with countless pressing issues waiting for us to resolve, and anyone’s intellectual contribution to our world matters.
 
