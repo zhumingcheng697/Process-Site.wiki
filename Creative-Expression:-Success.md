@@ -30,10 +30,26 @@ I first went to Target, looked around in the store, only to be told that they ar
 
 I then continued wandering around in the neighborhood, looking for places that sell matches. At the fifth store, the shop assistants finally said that they do sell matches, but when we searched for matches on the shelves and failed to find any, we came to the conclusion that all the matches had been sold out.
 
-Just as I was almost going to give up, I stepped into a sixth store and found boxes of matches on a shelf. These matchboxes were so huge. They were almost as big as a juice box. I immediately bought a box and headed back.
+Just as I was almost going to give up, I stepped into a sixth store and found boxes of matches on a shelf. I immediately bought a box and headed back.
 
-![Matchbox in hand](https://github.com/zhumingcheng697/Process-Site/blob/master/MatchBox_1.jpeg)
+![Matchbox](https://github.com/zhumingcheng697/Process-Site/blob/master/Matchbox/Matchbox.jpg)
 
-It took me longer than an hour to find this matchbox, and I almost walked halfway to Pratt, which is nearly 2 miles away from school.
+It took me longer than an hour to find this matchbox, and I walked almost halfway to Pratt, which is nearly 2 miles away from school.
+
+I opened the matchbox when I got back to my dorm, and found hundreds of matches scattered around in this huge box.
+
+![Opened Matchbox](https://github.com/zhumingcheng697/Process-Site/blob/master/Matchbox/Opened%20Matchbox.jpg)
+
+I started to wonder, in this age when matches are rarely ever used and sold, isn’t being able to get a matchbox a huge success by itself?
+
+I emptied the matchbox, placed the receipt in the box as a “certificate” for my success, and put all the matches back in.
+
+![Matchbox with Receipt](https://github.com/zhumingcheng697/Process-Site/blob/master/Matchbox/Matchbox%20with%20Receipt.jpg)
+
+Besides, this is my first time being in New York since seven years ago, and also my very first time living abroad completely independently. Being able to safely navigate myself in this unfamiliar environment on my own for all these days is already a major success for me on its own.
+
+So I put my MetroCard inside this matchbox as well, serving as the “evidence” of my success getting used to the city and my new life here as an international student.
+
+![Matchbox with Receipt and MetroCard](https://github.com/zhumingcheng697/Process-Site/blob/master/Matchbox/Matchbox%20with%20Receipt%20and%20MetroCard.jpg)
 
 ### 20 × 30 inch
