@@ -1,4 +1,4 @@
-**September n, 2019**
+**September 22, 2019**
 
 At the end of our class on Monday, professor Dalit assigned us the homework to make a creative expression on one of the following topics: _Fear_, _Success_, _Wholesome_, _Curiosity_, _Impulse_, and _Love_.
 
@@ -19,6 +19,22 @@ I am a college student, and I am a college student who has traveled across the o
 I added “student” and “travel” to the Google search keyword and found some pictures that are much more relevant to me: some about excelling in class and being positive, others about being able to navigate oneself in a foreign land and get accustomed to it.
 
 I then reorganized these pictures in my photo-editing software, and printed it out on paper.
+
+### 20 × 30 inch
+
+After the class on Monday, I started to wonder which medium should I choose for this 20 × 30 presentation.
+
+Paper was the first that came to mind. Designing a poster, printing it out on separate pieces of paper, and stitching the pieces together appeared to be one of the most intuitive choices for me.
+
+However, I have never designed a poster that big before, and how to print and stitch the paper together also seemed to be a very tedious matter.
+
+Is there an easier, simpler way?
+
+As I opened the door to my dorm, I saw my closet and my suitcase on top of it, and I suddenly had an idea.
+
+![Suitcase on the Closet](https://github.com/zhumingcheng697/Process-Site/blob/master/20%20%C3%97%2030/Suitcase%20on%20the%20Closet.jpeg)
+
+
 
 ### Matchbox
 
@@ -51,5 +67,3 @@ Besides, this is my first time being in New York since seven years ago, and also
 So I put my MetroCard inside this matchbox as well, serving as the “evidence” of my success getting used to the city and my new life here as an international student.
 
 ![Matchbox with Receipt and MetroCard](https://github.com/zhumingcheng697/Process-Site/blob/master/Matchbox/Matchbox%20with%20Receipt%20and%20MetroCard.jpg)
-
-### 20 × 30 inch
