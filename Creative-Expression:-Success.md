@@ -24,7 +24,7 @@ I then reorganized these pictures in my photo-editing software, and printed it o
 
 After the class on Monday, I started to wonder which medium should I choose for this 20 × 30 presentation.
 
-Paper was the first that came to mind. Designing a poster, printing it out on separate pieces of paper, and stitching the pieces together appeared to be one of the most intuitive choices for me.
+Paper was the first that came to mind. Designing a poster, printing it out on separate pieces of paper, and stitching the pieces together appeared to be one of the most natural choices for me.
 
 However, I have never designed a poster that big before, and how to print and stitch the paper together also seemed to be a very tedious matter.
 
