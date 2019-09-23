@@ -14,7 +14,7 @@ At first, I searched for pictures about “success” on Google, but most of the
 
 I asked my self: who am I?
 
-I am a college student, and I am a college student who has traveled across the ocean to study in the US.
+I am a college student, and I am a college student who has traveled all the way from a different continent to study here in the US.
 
 I added “student” and “travel” to the Google search keyword and found some pictures that are much more relevant to me: some about excelling in class and being positive, others about being able to navigate oneself in a foreign land and get accustomed to it.
 
@@ -46,7 +46,7 @@ I took out my NYU admission letter, high school diploma, transcripts, driving li
 
 I then started sticking these “proofs of success” in my suitcase.
 
-I placed my “successes” in the Chinese system — such as my high school transcript and my Chinese driving license — on the left side, and my other “successes” — like my TOEFL transcript and the letter that confirmed my admission to IDM — on the right side.
+I placed my “successes” in the Chinese system — such as my high school transcript and my Chinese driving license — on the left side, and my other “successes” — like my TOEFL score report and the letter that confirmed my admission to IDM — on the right side.
 
 ![Outer Left Side of the Suitcase](https://github.com/zhumingcheng697/Process-Site/blob/master/20%20%C3%97%2030/Outer%20Left%20Side%20of%20the%20Suitcase.jpg)
 ![Outer Right Side of the Suitcase](https://github.com/zhumingcheng697/Process-Site/blob/master/20%20%C3%97%2030/Outer%20Right%20Side%20of%20the%20Suitcase.jpg)
