@@ -3,7 +3,7 @@
 ## Assignments
 Thoughts on _Everything is a Remix_: [September 12, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Thoughts-on-“Everything-is-a-Remix”)
 
-Creative Expression — Success: [September 22, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Expression:-Success)
+Creative Expression — Success: [September 22, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Expression-—-Success)
 
 ## Random Stuff
 My first entry: [September 4, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/First-Ever-Entry)
