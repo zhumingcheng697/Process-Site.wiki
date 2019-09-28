@@ -14,7 +14,7 @@ I was also surprised by Claire’s creative problem-solving techniques. She cut 
 
 I often consider cooking as a boring, routine job, as people are usually just cooking the same dishes with the same recipes over and over again. However, for people like Claire who are actually finding recipes themselves, cooking is more like experimenting. There are so many ways things can go wrong, but there are only few ways to make things right. Finding the right timing, the right cooking method, and the right amount of ingredient is essential to finding a good recipe. Everything has to go through this iterative process and be tested repeatedly until it is perfect—or some may say it never will.
 
-Yet, one thing about this “gourmet” concept that I started to question is its worthiness. In the end, when asked how much she would sell her instant noodles at, Claire said that she would sell it at 50 dollars per packet. This price tag seemed like a lot to me, and, considering all the ingredients she had used, a packet probably does cost that much.
+Yet, one thing about this “gourmet ramen” concept that I started to question is its worthiness. In the end, when asked how much she would sell her instant noodles at, Claire said that she would sell it at 50 dollars per packet. This price tag seemed like a lot to me, and, considering all the ingredients she had used, a packet probably does cost that much.
 
 I did some research online afterwards and found out that an average packet of instant noodles would cost less than a dollar, with some less fancy ones even below 50 cents. Apart from the fact that Claire’s ramen was handmade, the only difference between her 50-dollar “gourmet” ramen and the mass-produced 50-cent ramen on the market is the recipe.
 
