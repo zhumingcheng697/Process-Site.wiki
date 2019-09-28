@@ -5,6 +5,8 @@ Thoughts on _Everything is a Remix_: [September 12, 2019](https://github.com/zhu
 
 Creative Expression — Success: [September 22, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Expression-—-Success)
 
+Thoughts on _Gourmet Makes_: [September 27, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Thoughts-on-“Gourmet-Makes”)
+
 ## Random Stuff
 My first entry: [September 4, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/First-Ever-Entry)
 
