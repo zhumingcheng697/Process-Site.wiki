@@ -10,4 +10,4 @@ When I searched for pictures about Hawaii, almost every one of them showed me th
 
 Knowing that Portugal is a place close to the ocean as well, I decided that “water” should play an important part in our project.
 
-I was also impressed by the pristine natural environment at Hawaii, and I wanted to incorporate a sense of eco‑friendliness and environmental protection into our project.
+I was also impressed by the pristine tropical environment at Hawaii, and I wanted to incorporate a sense of eco‑friendliness and environmental protection into our project.
