@@ -7,6 +7,8 @@ Creative Expression — Success: [September 22, 2019](https://github.com/zhuming
 
 Thoughts on _Gourmet Makes_: [September 27, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Thoughts-on-“Gourmet-Makes”)
 
+Midterm Project – Initial Ideas: [October 5, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Midterm-Project-–-Initial-Ideas)
+
 ## Random Stuff
 My first entry: [September 4, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/First-Ever-Entry)
 
