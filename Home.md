@@ -9,6 +9,8 @@ Thoughts on _Gourmet Makes_: [September 27, 2019](https://github.com/zhumingchen
 
 Midterm Project — Initial Ideas: [October 5, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Midterm-Project-—-Initial-Ideas)
 
+Midterm Project — Self Reflection: [October 18, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Midterm-Project-—-Self-Reflection)
+
 ## Random Stuff
 My first entry: [September 4, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/First-Ever-Entry)
 
