@@ -6,7 +6,7 @@ Almost as soon as I knew the existence of this assignment on the syllabus during
 
 SwiftUI was announced earlier this year during the Apple Worldwide Developers Conference 2019. It is a new framework developed by Apple to help developers design and manipulate UI elements more easily and intuitively when building an app. It is based on the Swift programming language, which is also created by Apple.
 
-I have actually done some self-driven coding projects in Swift using Swift Playground, but none of them have a user interface. So with the recent release of SwiftUI, and my goal to learn how to create an actual app with all the user interaction and event handling, self-learning SwiftUI in two weeks seem to be quite a natural decision for me to make.
+I have actually done some self-driven coding projects in Swift using Swift Playground, but none of them have a user interface. So with the recent release of SwiftUI, and my goal to learn how to create an actual app with all the user interaction and event handling, self-learning SwiftUI in these two weeks seem to be quite a natural decision for me to make.
 
 ![Playing Around with Sample Code](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%201/Playing%20Around%20with%20Sample%20Code.png)
 
