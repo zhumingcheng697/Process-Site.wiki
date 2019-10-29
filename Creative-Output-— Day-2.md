@@ -20,13 +20,15 @@ In these few lines of code, for instance, I didn’t specify where I want the te
 
 I then wanted to add a paragraph of text, just to try out how the program would respond.
 
-At first, I stepped into an error when I tried to add a second `Text` element. I looked up on the [tutorial](https://developer.apple.com/tutorials/swiftui/creating-and-combining-views#combine-views-using-stacks) and it told me that I have to embed the two `Text` elements into either a `VStack` or an `HStack`, which groups the text and tells the program whether to layout the texts vertically or horizontally.
+At first, I stepped into an error when I tried to add a second `Text` element. I looked up on the [tutorial](https://developer.apple.com/tutorials/swiftui/creating-and-combining-views#combine-views-using-stacks) and I realized that I have to embed the two `Text` elements into either a `VStack` or an `HStack`, which groups the text and tells the program whether to layout the texts vertically or horizontally.
+
+![Error for Missing Stack](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%202/Error%20for%20Missing%20Stack.png)
 
 After placing the heading and the paragraph in a `VStack`, the program now runs smoothly.
 
-![Creative a Paragraph](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%202/Creative%20a%20Paragraph.png)
-
-I switched the testing screen size from an iPhone to an iPad, and amazingly the heading and the paragraph are still perfectly in the center of the screen, regardless of the screen size!
+I also switched the testing screen size from an iPhone to an iPad, and amazingly the heading and the paragraph are still perfectly in the center of the screen, regardless of the screen size!
 
 The only problem now is that the paragraph spreads out too far on the screen, leaving almost no room on the two sides and making the screen looks too compact.
+
+I again looked up on the [tutorial](https://developer.apple.com/tutorials/swiftui/creating-and-combining-views#combine-views-using-stacks), I found out that a `.padding()`
 
