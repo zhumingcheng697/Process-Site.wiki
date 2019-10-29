@@ -6,9 +6,9 @@ After I got up in the morning, I fired up Xcode, and created a new Single View A
 
 ![Creating New Project](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%202/Creating%20New%20Project.png)
 
-I’m thinking about adding a few lines of text first, and maybe add an image if time permits.
+I’m thinking about adding a few lines of text first, and then try out how to layout the texts if time permits.
 
-Since Apple just announced the AirPods Pro yesterday, I quickly decided to make an app about it.
+Since Apple just announced the AirPods Pro yesterday, I quickly decided to make it the theme for today.
 
 I created a heading that says “AirPods Pro,” added a few adjustments to it, like the font size, font weight, and font color. 
 
@@ -30,5 +30,16 @@ I also switched the testing screen size from an iPhone to an iPad, and amazingly
 
 The only problem now is that the paragraph spreads out too far on the screen, leaving almost no room on the two sides and making the screen looks too compact.
 
-I again looked up on the [tutorial](https://developer.apple.com/tutorials/swiftui/creating-and-combining-views#combine-views-using-stacks), I found out that a `.padding()`
+![Working Paragraph](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%202/Working%20Paragraph.png)
 
+I again looked up on the [tutorial](https://developer.apple.com/tutorials/swiftui/creating-and-combining-views#combine-views-using-stacks) and found out that a `.padding()` call would be what I need.
+
+I then added another `Text` element showing the price, played around with setting custom colors using RGB values and laying out different `Text` elements using an `HStack` stacked inside a `VStack`, and used a `Spacer()` call to further specify how I want the layout to be.
+
+I also found out by accident that I can put an argument inside the `.padding()` call to make the spaces occur only on some specific sides.
+
+![Paddings and Spacers](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%202/Paddings%20and%20Spacers.png)
+
+For tomorrow, I plan to start working with importing and displaying images, and also try out what built-in effects SwiftUI have for modifying images.
+
+I have also uploaded the [code](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%202/ContentView.swift) that I have worked on today. Feel free to check it out!
