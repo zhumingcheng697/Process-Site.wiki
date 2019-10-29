@@ -12,6 +12,8 @@ Thoughts on _Gourmet Makes_: [September 27, 2019](https://github.com/zhumingchen
 
 Creative Output — Day 1: [October 28, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-1)
 
+Creative Output — Day 2: [October 29, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-2)
+
 ## Midterm Project
 
 Midterm Project — Initial Ideas: [October 5, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Midterm-Project-—-Initial-Ideas)
