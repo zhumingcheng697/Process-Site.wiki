@@ -1,11 +1,18 @@
 # Welcome to the Process Site of McCoy Zhu!
 
-## Assignments
+## Weekly Assignments
+
 Thoughts on _Everything is a Remix_: [September 12, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Thoughts-on-“Everything-is-a-Remix”)
 
 Creative Expression — Success: [September 22, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Expression-—-Success)
 
 Thoughts on _Gourmet Makes_: [September 27, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Thoughts-on-“Gourmet-Makes”)
+
+## Creative Output
+
+Creative Output — Day 1: [October 28, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-1)
+
+## Midterm Project
 
 Midterm Project — Initial Ideas: [October 5, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Midterm-Project-—-Initial-Ideas)
 
