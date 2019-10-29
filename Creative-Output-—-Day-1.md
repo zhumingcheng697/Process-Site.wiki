@@ -1,6 +1,6 @@
 **October 28, 2019**
 
-Today is my first day in this two-week Creative Output assignment.
+Today is my first day doing this two-week-long Creative Output assignment.
 
 Almost as soon as I knew the existence of this assignment on the syllabus during our first day of class, I have decided that I would try to create an app using SwiftUI during the two weeks’ time.
 
