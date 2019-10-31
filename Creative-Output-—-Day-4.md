@@ -1,0 +1,23 @@
+**October 31, 2019**
+
+This morning, because the Mac App Store has been somehow unaccessible through NYU Wi-Fi since the very beginning, I went to the developers’ website and downloaded the latest Xcode release through my browser.
+
+Many people would recommend not updating these technical stuff too often—which I would also recommend others especially when it comes to programming and iOS app development, as Apple has been notorious for changing their API every a few weeks—but my iPhone on iOS 13.2 is no longer supported by the old Xcode 11.0 that I have been using, so I had no choice but to update.
+
+Anyway, after I updated to Xcode 11.2, I have realized that the automatic layout changed once again without me changing any lines of code.
+
+![Changed Layout after Update](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%204/Changed%20Layout%20after%20Update.png)
+
+And after a closer look, I have noticed that it wasn’t just the layout that has changed.
+
+The font size for the texts has changed, and the paragraph also got cropped off once again.
+
+Everything just happened overnight without me changing any code.
+
+I added some padding around the huge image on the top, but the overall layout and the paragraph still remained the same.
+
+I grouped the paragraph and the last two images into a `ScrollView`, which is, like the name suggests, a scrollable view, and it finally starts working.
+
+I tested it out in a live preview, and when I dragged the screen on the preview device, the scrolling actually worked.
+
+![Scroll View](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%204/Scroll%20View.png)
