@@ -69,3 +69,5 @@ I have accidentally found out that the sequence of each modifier matters a lot. 
 For tomorrow, I plan to start working with either some basic animations and interactions, or storing and accessing data.
 
 The code I worked on today is uploaded [here](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%203/ContentView.swift).
+
+Also, I have realized that the Apple [tutorial](https://developer.apple.com/tutorials/swiftui/creating-and-combining-views#combine-views-using-stacks) may not be exactly what I need, and I have decide to look up some other sources (mainly videos) on the Internet as well.
