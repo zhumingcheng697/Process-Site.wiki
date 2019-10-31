@@ -64,4 +64,8 @@ It’s the downside for too much automation, I guess.
 
 I also added a few other effect, like adjusting image brightness, blurring out the image, and rounding image corners, just to have a better idea of how these effects work.
 
-I have noticed that the sequence of each modifier matters a lot. Notice how applying the blurring and the corner rounding in two different orders would result in edges of drastically different looks.
+I have accidentally found out that the sequence of each modifier matters a lot. Notice how applying the blurring and the corner rounding in two different orders would result in edges of drastically different looks.
+
+For tomorrow, I plan to start working with either some basic animations and interactions, or storing and accessing data.
+
+The code I worked on today is uploaded [here](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%203/ContentView.swift).
