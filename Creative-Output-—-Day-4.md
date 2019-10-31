@@ -26,3 +26,18 @@ I then started what I was supposed to start working on since the very beginning 
 
 The first step was to declare a variable with a `@State` tag.
 
+I didn’t know why there has to be such a tag, but the program always throw me an error if I don’t include the tag, so I just added it anyway. 
+
+At first, I wanted to recreate something like the “3D Touch” effect with animation: the image would change in some way when the user press on the screen, and change back to its original shape when the user releases his/her finger.
+
+I have found an modifier called `.onLongPressGesture()`, and I think that would be a nice way to find out if a long press has been registered (since 3D Touch has been officially depreciated by Apple).
+
+I then added a few other effects on the image—including rotation and scaling—that depends on the `@State` variable I have just created.
+
+After adding the `.animation()` modifier that handles the animation automatically, I tested the design out in the live preview.
+
+It worked quite well registering the long press and doing the first part of the animation, but returning to the initial state just isn’t happening.
+
+I immediately realized that I need to make the variable return to its default value, but I just didn’t know how to do so.
+
+I then decided to do a simpler animation.
