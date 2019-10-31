@@ -21,3 +21,8 @@ I grouped the paragraph and the last two images into a `ScrollView`, which is, l
 I tested it out in a live preview, and when I dragged the screen on the preview device, the scrolling actually worked.
 
 ![Scroll View](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%204/Scroll%20View.png)
+
+I then started what I was supposed to start working on since the very beginning this morning: animation.
+
+The first step was to declare a variable with a `@State` tag.
+
