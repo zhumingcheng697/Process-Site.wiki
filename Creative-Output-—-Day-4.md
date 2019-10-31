@@ -24,17 +24,19 @@ I tested it out in a live preview, and when I dragged the screen on the preview 
 
 I then started what I was supposed to start working on since the very beginning this morning: animation.
 
-The first step was to declare a variable with a `@State` tag.
+The first step was to declare a variable with a `@State` tag to describe what state the elements are.
 
-I didn’t know why there has to be such a tag, but the program always throw me an error if I don’t include the tag, so I just added it anyway. 
+I didn’t really know why there has to be such a tag, but the program always throw me an error if I don’t include the tag, so I just added it anyway.
 
-At first, I wanted to recreate something like the “3D Touch” effect with animation: the image would change in some way when the user press on the screen, and change back to its original shape when the user releases his/her finger.
+At first, I wanted to recreate something like the “3D Touch” effect with animation: the image would change in some way when the user press on the screen, and change back to its original style when the user releases his/her finger.
 
 I have found an modifier called `.onLongPressGesture()`, and I think that would be a nice way to find out if a long press has been registered (since 3D Touch has been officially depreciated by Apple).
 
-I then added a few other effects on the image—including rotation and scaling—that depends on the `@State` variable I have just created.
+I added a few effects on the image—including rotation and scaling—that depends on the `@State` variable I have just created.
 
 After adding the `.animation()` modifier that handles the animation automatically, I tested the design out in the live preview.
+
+![One-Way Animation](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%204/One-Way%20Animation.png)
 
 It worked quite well registering the long press and doing the first part of the animation, but returning to the initial state just isn’t happening.
 
