@@ -38,8 +38,28 @@ After adding the `.animation()` modifier that handles the animation automaticall
 
 ![One-Way Animation](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%204/One-Way%20Animation.png)
 
-It worked quite well registering the long press and doing the first part of the animation, but returning to the initial state just isn’t happening.
+It worked quite well registering the long press and doing the first part of the animation, but returning to the initial state just wasn’t happening.
 
-I immediately realized that I need to make the variable return to its default value, but I just didn’t know how to do so.
+I immediately realized that I might need to make the `@State` variable return to its original value after the press, but I didn’t know how to do so.
 
-I then decided to do a simpler animation.
+After a while, I decided to do a much simpler animation: press once to rotate and scale, press again to get back to the original shape.
+
+I slightly changed a few lines of code and it starts to animate back and forth as I press on the image now.
+
+I also added some similar animations to the other two images, and I worked out pretty well.
+
+![Multiple Reversible Animations](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%204/Multiple%20Reversible%20Animations.png)
+
+Through these trials, I found out that SwiftUI would automatically adjust the spacing between different elements in real time if any of the two elements become too close or too far to each other, and this adjustment can also be animated with a simple `.animation()` call.
+
+This is a really useful feature to have, especially once the UI elements get more and more complicated, programming their individual behaviors one by one would be almost impossible.
+
+At last, I switch the testing device to an iPad in order to check out the compatibility of the code on screens of different sizes.
+
+![Animation on Big Screen](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%204/Animation%20on%20Big%20Screen.png)
+
+Just as I expected, the animations and layout also worked quite well on the big screen, thanks to the SwiftUI’s intelligent real-time adjustments.
+
+For tomorrow, I will try to work on some more advanced interactions, maybe build a few buttons.
+
+The code I worked on today is uploaded [here](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%204/ContentView.swift).
