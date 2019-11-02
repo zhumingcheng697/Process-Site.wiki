@@ -38,7 +38,7 @@ But later today, another weird issue starts to bother me.
 
 The previews in Xcode are still working, but I wasn’t able to export my project onto my phone.
 
-![]
+![Code Signing Issue](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%206/Code%20Signing%20Issue.png)
 
 I was able to do so a few days ago, but this time, some code signing problem occurred.
 
@@ -49,3 +49,9 @@ Another pop-up window that asked me to type in my user name and password kept sh
 After some research online, I’m more than certain that the two word issues are all related to the `keychain` in macOS.
 
 I tried to restart my machine and resetting the `keychain` multiple times, but the same problem still persists.
+
+I was thinking about erasing my hard drive and reinstalling macOS on it with my previous backups, but it would just waste me too much time and I don’t even know if it would fix the problem.
+
+Finally I have decided to ignore these issues for the time being and fix them later in the week when I have enough time available.
+
+For tomorrow, I will try to figure out why the things I wasn’t able to do yesterday (using variables as parameters for modifiers) could be done today, and what’s causing the issue.
