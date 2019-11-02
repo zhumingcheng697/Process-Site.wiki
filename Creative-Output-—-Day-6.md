@@ -10,7 +10,7 @@ I have successfully used the slider that controls the IP rating to also control 
 
 Afterwards, I uncommented these lines that I have just commented out, expecting that Xcode would once again throw me errors.
 
-What’s even more surprising was that, after siting and waiting in front of my laptop screen for a long time, no errors were thrown!
+What’s even more surprising this time was that, after waiting in front of my laptop and starring into the screen for a long time, I didn’t see any errors that pop up!
 
 I tried adding back the padding adjusting and font size changing effects I once intended to add yesterday, but for some reason, it didn’t work out this time.
 
@@ -20,11 +20,11 @@ I have commented out almost every lines of important code, but Xcode still keeps
 
 What always drives me crazy about programming is that, I often don’t know why something doesn’t work, and when it actually starts working, I also don’t know why it works.
 
-Most of the times, it is my problem for not thinking things through, but this time, I’m more than certain that SwiftUI is to blame.
+For most of the times, it is my problem for not thinking things through, but this time, I’m more than certain that SwiftUI is to blame.
 
 I don’t know whether to laugh or to cry, realizing that deleting and adding back the exact lines of code can actually solve errors in SwiftUI.
 
-After complaining for a while, I added a toggle to show and hide the long paragraph in my app.
+After complaining for a while, I sat back on my seat and tried adding a toggle to show and hide the long paragraph in my app.
 
 Comparing to the `Stepper` and `Slider` elements I worked with yesterday, `Toggle` is a more straightforward element.
 
@@ -32,4 +32,4 @@ I have pretty much figured out that I would still have to call my variable with 
 
 ![Hiding Paragraph with Toggle](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%206/Hiding%20Paragraph%20with%20Toggle.png)
 
-All I needed to do was to wrap the `Text` element in a `if` statement, which tells the program to only display the paragraph when the toggle is switched to on.
+All I needed to do was to wrap the `Text` element in a `if` statement, which tells the program to only display the paragraph when the toggle is switched on.
