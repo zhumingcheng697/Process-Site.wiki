@@ -1,14 +1,14 @@
 **November 2, 2019**
 
-Last night, as I was looking online for what others have been using sliders for, someone who [used a slider to control the scale of an image](https://www.ioscreator.com/tutorials/swiftui-scale-image-tutorial) caught me eyes: from what I have learned yesterday, isn’t that not allowed?
+Last night, as I was looking online for what others have been using sliders for, someone who [used a slider to control the scale of an image](https://www.ioscreator.com/tutorials/swiftui-scale-image-tutorial) caught me eyes: from what I have learned yesterday, isn’t that not allowed in SwiftUI?
 
-Today, I went back to Xcode and surprisingly found out that if I comment out some lines of code that throw me errors, similar effects are actually plausible.
+Today, I went back to Xcode and surprisingly found out that if I comment out some lines of code that throw me errors, it is actually plausible to achieve some similar effects.
 
 ![Control Corner Radius with Slider](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%206/Control%20Corner%20Radius%20with%20Slider.png)
 
-I have successfully used the slider that controls the IP rating to also control the corner radius of another image, and it actually worked.
+I have successfully used the slider that controls the IP rating to also control the corner radius of another image, and it worked pretty well.
 
-Afterwards, I uncommented these lines, expecting Xcode would once again throw me errors.
+Afterwards, I uncommented these lines that I have just commented out, expecting that Xcode would once again throw me errors.
 
 What’s even more surprising was that, after siting and waiting in front of my laptop screen for a long time, no errors were thrown!
 
