@@ -33,3 +33,19 @@ I have pretty much figured out that I would still have to call my variable with 
 ![Hiding Paragraph with Toggle](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%206/Hiding%20Paragraph%20with%20Toggle.png)
 
 All I needed to do was to wrap the `Text` element in a `if` statement, which tells the program to only display the paragraph when the toggle is switched on.
+
+But later today, another weird issue starts to bother me.
+
+The previews in Xcode are still working, but I wasn’t able to export my project onto my phone.
+
+![]
+
+I was able to do so a few days ago, but this time, some code signing problem occurred.
+
+This actually wasn’t the only thing that went wrong.
+
+Another pop-up window that asked me to type in my user name and password kept showing up, and it would always reappear after I have typed in the right credentials.
+
+After some research online, I’m more than certain that the two word issues are all related to the `keychain` in macOS.
+
+I tried to restart my machine and resetting the `keychain` multiple times, but the same problem still persists.
