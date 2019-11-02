@@ -58,4 +58,4 @@ Finally I have decided to ignore these issues for the time being and fix them la
 
 For tomorrow, I will try to figure out why the things I wasn’t able to do yesterday (using variables as parameters for modifiers) could be done today, and what’s causing the issue.
 
-The code I worked on today is uploaded [here]().
+The code I worked on today is uploaded [here](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%206/ContentView.swift).
