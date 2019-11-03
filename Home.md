@@ -24,6 +24,20 @@ Creative Output — Day 6: [November 2, 2019](https://github.com/zhumingcheng697
 
 Creative Output — Day 7: [November 3, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-7)
 
+Creative Output — Day 8: [](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-8)
+
+Creative Output — Day 9: [](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-9)
+
+Creative Output — Day 10: [](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-10)
+
+Creative Output — Day 11: [](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-11)
+
+Creative Output — Day 12: [](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-12)
+
+Creative Output — Day 13: [](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-13)
+
+Creative Output — Day 14: [](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-14)
+
 ## Midterm Project
 
 Midterm Project — Initial Ideas: [October 5, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Midterm-Project-—-Initial-Ideas)
