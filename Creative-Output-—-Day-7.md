@@ -36,21 +36,21 @@ To begin with, there is no benefit in having to manually do the conversion: the 
 
 I really hope that this issue can be resolved by Apple as soon as possible, so that no one else would be so annoyed and frustrated like I did in the past two days for the exact same reason.
 
-![2D Array for Font Weights](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%207/2D%20Array%20for%20Font%20Weights.png)
-
 The next thing I tried to do today was to control the font weight of my text with a `Picker`.
 
 Because font weights are describe using a `Font.Weight` value in Swift, instead of using a `String` value (like `Font.Weight.heavy` instead of `"heavy"`), the actual font weight values cannot be displayed on screen or on a picker in text (imagine trying to convert an MP3 file into plain text).
 
+![2D Array for Font Weights](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%207/2D%20Array%20for%20Font%20Weights.png)
+
 I first tried to store the values inside a 2D array: to pair a `String` description with a `Font.Weight` font weight and group these pairs together.
 
-One thing I failed to realize was that elements inside an array are always of the same type, and pairing values in different types would cause errors.
+One thing I failed to realize was that elements inside an array should always be of the same type, and pairing values in different types would cause errors.
 
 I then tried to store these values inside a `Dictionary`, but it still had its limitations and didn’t work like I intended.
 
-![Control Font Weight with Picker](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%207/Control%20Font%20Weight%20with%20Picker.png)
-
 I finally decided to create two independent arrays, one with the `String` descriptions and the other with `Font.Weight` font weights, and use a third `Int` value to pair each description and font weight together logically, instead of actually pairing them together in an array or a `Dictionary`.
+
+![Control Font Weight with Picker](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%207/Control%20Font%20Weight%20with%20Picker.png)
 
 Once I have figured out how to store the different values, I only needed to link the descriptions with the picker and the font weights with the paragraph.
 
@@ -58,12 +58,14 @@ With a few lines of additional codes, I have also achieved changing font weight 
 
 The last thing I tried today was to add a context menu, like the iOS 13 and iPadOS style pop-up window that shows the user some contextual actions.
 
+I made the “copy to clipboard action” work on the simulators, but for some reason, the simulator would crash if I tried to store the image to Photos.
+
+The code is supposed to be working, so probably it was just because I’m running it on a simulator, not on an actual device, that has been causing the issue.
+
+I also wanted to scale down the glyphs in the context menu like the way Apple did (mine looks out of scale now), but I looked up all over the internet and still haven’t figured out the exact percentage at which I need to scale it down, so I just left it untouched.
+
 ![Context Menu](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%207/Context%20Menu.png)
 
-I made the copy to clipboard action work on the simulators, but for some reason, the simulator would crash if I tried to add the image to Photos.
-
-The code is supposed to be working, and probably it was just because I’m running it on a simulator, not on an actual device.
-
-I also wanted to scale down the glyphs in the context menu like the way Apple did, but I looked up all over online and still haven’t figured out the exact percentage I need to scale it down at, so I just left it untouched.
+Today marks the end of the first week of this two-week assignment, and I am pretty happy about what I have achieved so far.
 
 The code I worked on today is uploaded [here](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%207/ContentView.swift).
