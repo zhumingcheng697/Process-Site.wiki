@@ -28,7 +28,7 @@ No errors were thrown, and the live preview played perfectly.
 
 I started to believe that this `CGFloat` conversion might have been what is causing the problem.
 
-Probably, the compiler didn’t like being given a number that has not been converted manually and explicitly into a `CGFloat` and went on strike. Xcode, not knowing what has happened, started searching for potential problems that has prevented the code from compiling successfully, and found tons of unrelated, false positives.
+Probably, the compiler didn’t like being given a number that has not been converted manually and explicitly into a `CGFloat` and went on strike. Xcode, not knowing what has happened, started searching for potential problems that has prevented the code from compiling successfully, and found tons of unrelated, “false positives.”
 
 As to who is to blame, I still believe it is the SwiftUI compiler and the Xcode error-handling mechanism.
 
@@ -66,6 +66,14 @@ I also wanted to scale down the glyphs in the context menu like the way Apple di
 
 ![Context Menu](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%207/Context%20Menu.png)
 
-Today marks the end of the first week of this two-week assignment, and I am pretty happy about what I have achieved so far.
+Today marks the end of the first week of this two-week assignment, and I am pretty satisfied about what I have achieved so far.
 
-The code I worked on today is uploaded [here](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%207/ContentView.swift).
+I have learned how to work with texts, images, and some more advanced UI elements like steppers, toggles, pickers, sliders, and buttons.
+
+I have also gone through a lot of trouble along the way, the biggest of which being the `CGFloat` conversion issue and the resulting “false positive” errors, but most of them have been solved either by my continuous trials, or helpful information I found on the internet.
+
+One big problem that I have not yet solved is the keychain issue that I have run into since yesterday, and I am going to do whatever I can to try to solve it by the end of the next week.
+
+And starting tomorrow, I plan to open at least one—maybe two—new Xcode project using SwiftUI, and hopefully build them into actually apps on my phone by next Monday, so that I can have something more interesting and interactive to showcase during the lesson.
+
+The code I have worked on this week is uploaded [here](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%207/ContentView.swift).
