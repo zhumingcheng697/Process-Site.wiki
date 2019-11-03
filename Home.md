@@ -22,6 +22,8 @@ Creative Output — Day 5: [November 1, 2019](https://github.com/zhumingcheng697
 
 Creative Output — Day 6: [November 2, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-6)
 
+Creative Output — Day 7: [November 3, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-7)
+
 ## Midterm Project
 
 Midterm Project — Initial Ideas: [October 5, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Midterm-Project-—-Initial-Ideas)
