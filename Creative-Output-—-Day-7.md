@@ -60,7 +60,9 @@ The last thing I tried today was to add a context menu, like the iOS 13 and iPad
 
 I made the “copy to clipboard action” work on the simulators, but for some reason, the simulator would crash if I tried to store the image to Photos.
 
-The code is supposed to be working, so probably it was just because I was running it on a simulator, not on an actual device, that has been causing the issue.
+At first, I thought it was because I was running the app on a simulator, not on an actual device, that caused the issue, but then I looked into the error carefully and found out it was because I didn’t ask the user for permission before doing so. Mind-blowing, no? 
+
+I had to go to a seperate file called `info.plist` and manually add an entry in order to made the “add to photo library” function work.
 
 I also wanted to scale down the glyphs in the context menu like the way Apple did (mine looks out of scale now), but I looked up all over the internet and still haven’t figured out the exact size to which I need to scale it down, so I just left it untouched.
 
