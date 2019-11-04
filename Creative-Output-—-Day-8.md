@@ -2,9 +2,9 @@
 
 This morning, I once again spent a couple of hours trying to figure out the `keychain` issue that has been keeping me from loading my app onto my iPhone and iPad.
 
-I reset my Xcode account, rebooted my laptop multiple times, ran a couple of lines of code in the terminal, but the problem still persisted.
+I reset my Xcode account, rebooted my laptop multiple times, and ran a couple of lines of code in the terminal, but the problem still persisted.
 
-Right before I headed out to have lunch, I opened a new Xcode project.
+Right before I headed out for lunch, I opened a new Xcode project.
 
 I have decided to create an app that lists all the courses that I am going to take in the next semester.
 
@@ -22,11 +22,13 @@ SF Symbols are a set of universal glyphs Apple introduced at WWDC 2019 with Swif
 
 ![SF Symbols](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%208/SF%20Symbols.png)
 
-I have actually tried out SF Symbols [yesterday](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-7) when creating the context menu, but I didn’t go too deep on that. I just added a couple of symbols using the `Image(systemName: )` initializer and haven’t add a single modifier.
+I have actually tried out SF Symbols [yesterday](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-7) when creating the context menu, but I didn’t go too deep into it. I just added two symbols using the `Image(systemName: )` initializer and haven’t add a single modifier.
 
 Today, I first used a `.imageScale()` modifier to adjust the size of the glyph, but the scale to which it can be modified was quite limited. There were just three options: `.large`, `.middle`, and `.small`.
 
-I then looked up online and someone mentioned that SF Symbols can also be adjusted with some modifiers for texts.
+I tried using the `.scale()` modifier, but it scaled up the glyph like a bitmap, and blurred the glyph out.
+
+I then looked up online and someone mentioned that SF Symbols can also be adjusted with some modifiers used for texts.
 
 I tried using `.font()` to adjust the size of the glyph, and it actually worked.
 
@@ -34,7 +36,7 @@ I tried using `.font()` to adjust the size of the glyph, and it actually worked.
 
 The next thing I did was to built a `Class` to store all the information related to each course: the course name, course code, and the date, time, and place the class meets, etc.
 
-I added a default value for the glyph, as some courses may or may not have a very relevant SF Symbol available; and I also added a placeholder for the place where the class meets, so that neither I nor the user would have to  type out “TBA” or “N/A” by hand when initializing a new `Course` later on.
+I added a default value for the glyph, as some courses may or may not have a very relevant SF Symbol available; and I also added a placeholder for the place where the class meets, so that neither I nor the user would have to  type out “TBA,” “N/A” or even “I don’t know” by hand when initializing a new `Course` later on.
 
 After creating the `Course` `Class`, I put all the previous information I typed in the `View` into a new `Course` variable, and tested if it would work like intended.
 
@@ -46,7 +48,7 @@ I then created an array consisting two different courses, and tried to display t
 
 Unfortunately, the traditional `for ... in` Swift syntax doesn’t work here.
 
-I knew that there was some `ForEach()` syntax in SwiftUI, but didn’t know what are the arguments and parameters `ForEach()` require, or that `for ... in` isn’t compatible with views.
+I knew that there is a `ForEach()` syntax in SwiftUI, but didn’t know what are the arguments and parameters `ForEach()` require, or that `for ... in` is actually completely incompatible with views.
 
 After some research online, I was able to get the code working.
 
