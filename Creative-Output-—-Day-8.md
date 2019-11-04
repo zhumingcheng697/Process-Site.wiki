@@ -60,3 +60,8 @@ All I needed to do was to tap on the “Extract Subview” function in Xcode and
 
 I also noticed that the `VStack` that wrapped around the `ScrollView` is no longer needed after I added the `ScrollView`, so I just deleted it for the sake of simplicity.
 
+![Extracted Subview](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%208/Extracted%20Subview.png)
+
+For tomorrow, I plan to put the courses information I worked on today inside some colorful “cards” and probably design an edit screen that lets the user edit the courses information, if time permits. 
+
+The code I worked on today is uploaded [here](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%208/ContentView.swift).
