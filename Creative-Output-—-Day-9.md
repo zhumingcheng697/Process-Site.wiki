@@ -61,3 +61,7 @@ After that, I added the `bgColor: ` argument to some of the `Course` elements in
 Once the code has been reloaded, it actually looked very great.
 
 I intentionally tried to make it look like a rainbow, because I’ve realized that using random colors would make the screen very unharmonious and, well, ugly.
+
+For tomorrow, I plan to add a button that can add a new course to the list, and maybe find some way to edit the detail of each course if I get enough time.
+
+The code I worked on today is uploaded [here](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%209/ContentView.swift).
