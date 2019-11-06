@@ -1,4 +1,4 @@
-**November 5,2019**
+**November 5, 2019**
 
 Today is my second day working on my “courses” app.
 
