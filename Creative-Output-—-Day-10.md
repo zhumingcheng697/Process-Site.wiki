@@ -4,7 +4,7 @@ Today I am going to add a “add new course” function to my app.
 
 To begin with, I added a button atop my `ScrollView` on the screen.
 
-I used an SF Symbol as the glyph of the button, added some padding around it, and let it append a default `Course` element to the `courses` array that consists of all the courses displayed on the screen.
+I used an SF Symbol as the glyph of the button, added some padding around it, and let it append a default `Course` element to the “courses” array that consists of all the courses displayed on the screen.
 
 However, when I tapped on the button in the live preview, nothing changed on the screen.
 
@@ -12,9 +12,9 @@ However, when I tapped on the button in the live preview, nothing changed on the
 
 To be honest, I wasn’t so surprised.
 
-I have realized that real app development isn’t like what we have been learning on the creative coding class, namely, having a `draw` loop that repeats itself every a few milliseconds: nothing is updated on the screen until the system tells itself to do so.
+I have realized that real-world UI rendering isn’t like what we have been learning on the creative coding class, namely, having a `draw` loop that repeats itself every a few milliseconds: in the app world nothing on the screen is updated until the system tells itself to do so.
 
-In my case, I didn’t find a way to tell the program that the `courses` array has been updated and the screen needs to be refreshed.
+In my case, I didn’t find a way to tell the program that the “courses array has been updated and the screen needs to be refreshed.
 
 I remembered Apple mentioning something about `Binding Object` during WWDC this year, and that’s what was supposed to handle this “update” and “refresh” issue.
 
