@@ -26,7 +26,7 @@ And the next thing I did was to spread out each card evenly on the screen, creat
 
 I first tried to use a `.frame()` modifier, which constrains each card to a hard-coded size, say, 400px by 300px.
 
-The thing that would break the `.frame()` command is that, different devices have different screen sizes, and having hard-coded values would make the cards appear at the same size on different screens. One value may be ideal for a smaller phone, say, an iPhone 5s, but that would be way too tiny for an 12.9" iPad Pro.
+The thing that would break the `.frame()` command is that, different devices have different screen sizes, and having hard-coded values would make the cards appear at the exact same size on different screens. One value may be ideal for a smaller phone, say, an iPhone 5s, but that would be way too tiny for an 12.9" iPad Pro.
 
 Then, I decided to embed the original `VStack` inside an `HStack`, and add two `Spacer()` around the `VStack` to stretch the view out.
 
@@ -58,7 +58,7 @@ Besides some basic options like specifying the color and the color gamut (standa
 
 After that, I added the `bgColor: ` argument to some of the `Course` elements inside the array, and left others blank so that they can use the default color.
 
-Once the code has been reloaded, it actually looked very great.
+Once the code has been reloaded, it actually looked very nice.
 
 I intentionally tried to make it look like a rainbow, because I’ve realized that using random colors would make the screen very unharmonious and, well, ugly.
 
