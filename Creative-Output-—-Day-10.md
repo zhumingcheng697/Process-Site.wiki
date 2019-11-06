@@ -14,7 +14,7 @@ To be honest, I wasn’t so surprised.
 
 I have realized that real-world UI rendering isn’t like what we have been learning on the creative coding class, namely, having a `draw` loop that repeats itself every a few milliseconds: in the app world nothing on the screen is updated until the system tells itself to do so.
 
-In my case, I didn’t find a way to tell the program that the “courses array has been updated and the screen needs to be refreshed.
+In my case, I didn’t find a way to tell the program that the “courses” array has been updated and the screen needs to be refreshed.
 
 I remembered Apple mentioning something about `Binding Object` during WWDC this year, and that’s what was supposed to handle this “update” and “refresh” issue.
 
@@ -24,13 +24,13 @@ The problem is, many information online about SwiftUI were published before the 
 
 ![Adding Observed Tag](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2010/Adding%20Observed%20Tag.png)
 
-I tried adding an `@Observed` tag to my array, and also made my `Course` `Class` conform to the `ObservableObject` protocol, but it didn’t work.
+I tried adding an `@Observed` tag to my array, and also made my “Course” `Class` conform to the `ObservableObject` protocol, but it didn’t work.
 
 No compile-time or run-time errors were thrown, but neither did the screen update as I tap the button.
 
 I began to look into other’s “old” `Binding` code, and tried converting it to the “modern” `Observe` code.
 
-It suddenly occurred to me that it was not the individual `Course` objects that needs to be monitored and tell the program to update and screen, but rather the _array_ of `Course` objects.
+It suddenly occurred to me that it was not each _individual_ `Course` objects that needs to be monitored and tell the program to update and screen, but rather the _array_ of `Course` objects.
 
 But the question is, how am I supposed to turn an array into an `ObservableObject`?
 
@@ -54,9 +54,9 @@ I had no idea about what that meant and once again searched online.
 
 I soon found out that these “tags” that I have been referring to have a technical term called “wrappers,” and they can only exist inside a `View`, not outside it.
 
-Because I didn’t want my courses information—which spans dozens of lines—to take up the valuable space inside the main `ContentView`, I restored this “courses” array on the outside and let the “schedule” inside the `ContentView` access this array on the outside.
+Because I didn’t want my courses information—which spans dozens of lines—to take up the valuable space inside the main `ContentView`, I restored this “courses” array on the outside and let the “schedule” access this array from the inside.
 
-I also renamed the array and the `Schedule` from “courses” and “schedule” to “myCourses” and “mySchedule” to make it less confusing, although the old naming is totally correct syntactically.
+I also renamed the array and the `Schedule` object from “courses” and “schedule” to “myCourses” and “mySchedule” to make it less confusing, although the old naming is totally correct syntactically.
 
 ![Updating Correctly](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2010/Updating%20Correctly.png)
 
@@ -72,6 +72,10 @@ I first added an `.animation()` modifier to animate all the cards, but it has th
 
 ![Spring Animation](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2010/Spring%20Animation.png)
 
-I used a “spring” animation this time and it has a very nice bouncing effect when the screen updates.
+I used a “spring” animation this time and it has a very nice bouncy effect when the screen updates.
 
 I also messed around with the padding and spacing a little bit, so that the cards won’t get cropped out when they bounce into the screen.
+
+For tomorrow, I plan to create some way for the user to type in the custom information for the course they want to add, instead of adding default placeholders as I have been doing today.
+
+The code I worked on today is uploaded [here](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2010/ContentView.swift).
