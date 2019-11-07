@@ -72,5 +72,6 @@ _Deleting_, of course.
 
 I used some similar code for a long press gesture, and let the user delete a course by long pressing on it.
 
-Of course, these gestures are momentary “prototypes” for the time being, and I am definitely going to work on it tomorrow, but seeing it work is still quite satisfying.
+Of course, these gestures are momentary “prototypes” for the time being, and I am definitely going to work on the UI and UX for it tomorrow, but seeing it working is still quite satisfying.
 
+The code I worked on today is uploaded [here](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2011/ContentView.swift).
