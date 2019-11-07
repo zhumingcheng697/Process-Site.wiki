@@ -36,6 +36,41 @@ What I then did was to try accessing the information of the course I wanted to e
 
 Just as I expected, everything worked after I changed my way of editing courses information.
 
-One thing I only realized later was that, there is no way I would actually try to edit an arbitrary course by taping a button atop everything.
+One thing I only realized later was that, there is no way I would actually try to edit an arbitrary course by taping a button on top of everything.
 
-I would either have to added an edit button for every course, which is a very bad idea, or I would need to add a tap gesture for each course so that the program knows which course does the user want to edit.
+I would either have to added a special edit button for every course, which sounds like a very bad idea to me, or I would need to add a tap gesture for each course so that the program knows which course does the user want to edit.
+
+I have worked with tap gestures when creating animations on [day four](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-4), and adding a edit function to the tap wasn’t that hard.
+
+![Unable to Modify with Tap](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2011/Unable%20to%20Modify%20with%20Tap.png)
+
+I knew that modifying a single attribute of the course like “name” wouldn’t work, so I tried to modify the entire course firstly.
+
+However, because the “course” inside the `ForEach()` loop is very like passed as an immutable value, I wasn’t able to change it to a new `Course`.
+
+An error was thrown.
+
+I realized that I would have to modify the `Course` inside “mySchedule” directly, but I didn’t know how to pair the enumerated “course” inside the `ForEach()` loop with its “original self” inside “mySchedule.”
+
+Enumerating index within the `ForEach()` loop also wasn’t an option for me, since it would make old cards disappear as I have found out earlier.
+
+Just before I almost wanted to give up, I realized that I could let the program “manually” _search_ for the “original self” of the course inside “mySchedule” and return its index.
+
+![Tap Editing Working](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2011/Tap%20Editing%20Working.png)
+
+I looked up on how to use the `firstIndex(where:)` function, and compare the “id” for each “course”—which is something very helpful that Swift automatically generated for me after I made the `Course` Class `Identifiable`— to determine if there is a match.
+
+Miraculously, it worked!
+
+It also gave me a very subtle fade in fade out animation when I tapped on the card, which is kind of nice.
+
+After figuring out _adding_ and _modifying_, what comes next?
+
+![Long Press to Edit.png](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2011/Long%20Press%20to%20Edit.png)
+
+_Deleting_, of course.
+
+I used some similar code for a long press gesture, and let the user delete a course by long pressing on it.
+
+Of course, these gestures are momentary “prototypes” for the time being, and I am definitely going to work on it tomorrow, but seeing it work is still quite satisfying.
+
