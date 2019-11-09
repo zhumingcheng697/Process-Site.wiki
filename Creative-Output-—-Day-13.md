@@ -6,7 +6,7 @@ Basically, all I need to do was to built a `Picker`, and its underlying code is 
 
 However, because I have been building everything inside a `NavigationView`, the default picker threw me to another screen.
 
-![Lag in Transition]()
+![Lag in Transition](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2013/Lag%20in%20Transition.png)
 
 It had a weird laggy transition in between the screens, and it also broke the hierarchy of the entire list.
 
@@ -14,7 +14,7 @@ I tried to change the style of the picker with the `.pickerStyle()` modifier, li
 
 It at least let the picker stay nice with the rest of the list, but the label is kind of broken.
 
-![Broken Label]()
+![Broken Label](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2013/Broken%20Label.png)
 
 I looked up online and found a way to hide the label with a `.labelsHidden()` modifier, and created a custom label in the line above the color picker wheel instead.
 
@@ -22,7 +22,7 @@ I made the color of the label represent the current color selected on the color 
 
 I also put all the items on the list into a couple of `Section` to make the hierarchy clearer to the user.
 
-![Wheel Color Picker]()
+![Wheel Color Picker](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2013/Wheel%20Color%20Picker.png)
 
 One thing that I have noticed is that, even if I select a different custom color, the program will still create a new card in the default “NYU Violet” color.
 
@@ -32,7 +32,7 @@ I added a code to update the “bgColor” value after the user press the “Don
 
 I also let the “glyph” description automatically convert to lowercased letters, so that the user doesn’t need to worry about the auto-cap issue.
 
-![Working Color Picker]()
+![Working Color Picker](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2013/Working%20Color%20Picker.png)
 
 Now, it is about time to start working with editing courses.
 
@@ -42,7 +42,7 @@ I tried to use the enumerated “course” directly, but soon realized that it i
 
 Besides the color wheel—which is set to the default “NYU Violet” since I didn’t write the code for updating it—I was able to retrieve the information for each course now once I tap them, and I am also able to make some changes, but the changes are made regardless of the button the user tap on (“Done” or “Cancel”), and wouldn’t display on the screen.
 
-![Changes Not Updating]()
+![Changes Not Updating](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2013/Changes%20Not%20Updating.png)
 
 Once again, I am bothered with these updating issues.
 
@@ -52,7 +52,7 @@ I then solve the updating issue by creating a new `Course` to replace the old on
 
 However, although the canceled changes are not updated on the screen, they have actually been stored inside each `Course` already.
 
-![Canceled Changes being Stored]()
+![Canceled Changes being Stored](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2013/Canceled%20Changes%20being%20Stored.png)
 
 I tried to solve this issue by letting the program make a _copy_ of the selected course, and pass the _copy_ to the `EditingView`, instead of passing through the _origianl_ course directly.
 
@@ -62,7 +62,7 @@ Another annoying aspect about storing `Object` information using “pointer” (
 
 I made sure to create a new `Course` instead of copying with `=` this time, and the canceling finally worked.
 
-![Working Canceling]()
+![Working Canceling](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2013/Working%20Canceling.png)
 
 I have been using this “create new `Object` to copy” command a lot, so I also wrote a custom function called `copy()` inside the `Course` `Class` to make it simpler.
 
@@ -70,4 +70,4 @@ Another thing I did was to delay the animation for a few seconds, so that the us
 
 For tomorrow, I plan to find a better way to delete the cards (instead of long pressing), and hopefully get the app running on my computer.
 
-The code I worked on today is uploaded [here]().
+The code I worked on today is uploaded [here](https://github.com/zhumingcheng697/Process-Site/blob/master/Creative%20Output/Day%2013/ContentView.swift).
