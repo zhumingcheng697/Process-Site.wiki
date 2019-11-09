@@ -34,7 +34,7 @@ Creative Output — Day 11: [November 7, 2019](https://github.com/zhumingcheng69
 
 Creative Output — Day 12: [November 8, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-12)
 
-Creative Output — Day 13: [](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-13)
+Creative Output — Day 13: [November 9, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-13)
 
 Creative Output — Day 14: [](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-14)
 
