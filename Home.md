@@ -36,7 +36,9 @@ Creative Output — Day 12: [November 8, 2019](https://github.com/zhumingcheng69
 
 Creative Output — Day 13: [November 9, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-13)
 
-Creative Output — Day 14: [](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-14)
+Creative Output — Day 14: [November 10, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/Creative-Output-—-Day-14)
+
+Creative Output — “Courses”: [November 4, 2019 – November 10, 2019](https://github.com/zhumingcheng697/Process-Site/tree/master/Creative%20Output/“Courses”)
 
 ## Midterm Project
 
