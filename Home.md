@@ -51,7 +51,7 @@ My first entry: [September 4, 2019](https://github.com/zhumingcheng697/Process-S
 
 ### [Resume](https://github.com/zhumingcheng697/Process-Site/blob/master/Resume.pdf)
 
-### [Portfolio](https://github.com/zhumingcheng697/Process-Site/blob/master/Portfolio%20Details.pdf)
+### [Portfolio](https://github.com/zhumingcheng697/Process-Site/blob/master/Portfolio.pdf)
 
 ### [Send me an Email](mailto:mz1945@nyu.edu)
 
