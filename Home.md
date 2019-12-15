@@ -49,9 +49,9 @@ Midterm Project — Self Reflection: [October 18, 2019](https://github.com/zhumi
 ## Random Stuff
 My first entry: [September 4, 2019](https://github.com/zhumingcheng697/Process-Site/wiki/First-Ever-Entry)
 
-### [Resume](https://github.com/zhumingcheng697/Process-Site/blob/master/Resume.pdf)
+### [Resume](https://drive.google.com/open?id=107ZVhxtlaVvjVE1ThPPl5uPnwuO-Blg3)
 
-### [Portfolio](https://github.com/zhumingcheng697/Process-Site/blob/master/Portfolio.pdf)
+### [Portfolio](https://drive.google.com/open?id=1opXYBWy9MHuQZx8GOVvZQnDo-8oe1QV7)
 
 ### [Send me an Email](mailto:mz1945@nyu.edu)
 
